@@ -22,6 +22,7 @@
 - the yakuza's guide to babysitting ***(S2 WHEN URGFHFHD IT'S BEEN 4 YEARS...)***
 - the apothecary diaries
 - 罗小黑战记 (the legend of hei)
+- 八仙 (all wishes come true)
 
 I *am* in other fandoms, I'm just not as into them as the main ones above. But I might know a bit if you mention them 'u'
 
