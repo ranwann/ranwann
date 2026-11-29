@@ -10,10 +10,10 @@
 ***- (artist is @isaacinkyl on twt / X) -***
 - mbti ~ isfp-t • omnivert
 - en · 中 · bm
+- mostly nonverbal
 - I'm barely just slightly more talkative once you get to know me :P
 - good listener but bad at replies
 - very open to friend requests ^^
-- I draw sometimes * ***eyes your strawpage*** *
 - I'm kinda *(correction, VERY..)* blind so mb if I miss you/your messages or anything :')
 
 # fandoms I’m in!!
